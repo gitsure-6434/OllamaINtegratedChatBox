@@ -1,0 +1,12 @@
+com\ollama\chatbox\dto\ChatResponse.class
+com\ollama\chatbox\service\OllamaChatService.class
+com\ollama\chatbox\config\OllamaProperties.class
+com\ollama\chatbox\controller\HealthController.class
+com\ollama\chatbox\config\CorsConfig.class
+com\ollama\chatbox\dto\OllamaGenerateResponse.class
+com\ollama\chatbox\controller\GlobalExceptionHandler.class
+com\ollama\chatbox\config\OllamaConfig.class
+com\ollama\chatbox\OllamaIntegratedChatBoxApplication.class
+com\ollama\chatbox\controller\ChatController.class
+com\ollama\chatbox\config\CorsConfig$1.class
+com\ollama\chatbox\dto\OllamaGenerateRequest.class

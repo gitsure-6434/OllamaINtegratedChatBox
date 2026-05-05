@@ -1,0 +1,11 @@
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\config\CorsConfig.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\config\OllamaConfig.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\config\OllamaProperties.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\controller\ChatController.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\controller\GlobalExceptionHandler.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\controller\HealthController.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\dto\ChatResponse.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\dto\OllamaGenerateRequest.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\dto\OllamaGenerateResponse.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\OllamaIntegratedChatBoxApplication.java
+C:\O2UK\Training\MyGitCusrsor\OllamaIntegratedChatBox\backend\src\main\java\com\ollama\chatbox\service\OllamaChatService.java
